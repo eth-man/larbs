@@ -85,3 +85,4 @@ G,https://github.com/lukesmithxyz/dmenu.git,"runs commands and provides a UI for
 G,https://github.com/eth-man/ablocks.git,"is the status bar: i3blocks-compatible, with animated blocks and its own suckless icons."
 G,https://github.com/eth-man/st.git,"is a custom build of suckless's terminal emulator (Luke Smith's, forked)."
 ,slock,"allows you to lock your computer, and quickly unlock with your password."
+,xss-lock,"locks the screen when it times out and before the laptop sleeps."
